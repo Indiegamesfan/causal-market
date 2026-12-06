@@ -1,0 +1,226 @@
+import { n, type DomainPack } from '../helpers';
+
+export const indicesPack: DomainPack = {
+  nodes: [
+    // Required benchmark & ETF nodes (20)
+    n('idx_sp500', 'S&P 500 Index', 'index', 'US Equity', 'North America', {
+      ticker: '^GSPC',
+      unit: 'pts',
+      baselineVolatility: 0.01,
+      tags: ['us-equities', 'large-cap', 'benchmark'],
+    }),
+    n('idx_nasdaq100', 'Nasdaq-100 Index', 'index', 'US Tech Equity', 'North America', {
+      ticker: '^NDX',
+      unit: 'pts',
+      baselineVolatility: 0.014,
+      tags: ['tech', 'growth', 'duration', 'ai'],
+    }),
+    n('idx_dow', 'Dow Jones Industrial Average', 'index', 'US Equity', 'North America', {
+      ticker: '^DJI',
+      unit: 'pts',
+      baselineVolatility: 0.009,
+      tags: ['industrials', 'blue-chip', 'us'],
+    }),
+    n('idx_ftse100', 'FTSE 100 Index', 'index', 'UK Equity', 'Europe', {
+      ticker: '^FTSE',
+      unit: 'pts',
+      baselineVolatility: 0.008,
+      tags: ['uk', 'energy', 'mining', 'value'],
+    }),
+    n('idx_dax', 'DAX 40 Index', 'index', 'European Equity', 'Europe', {
+      ticker: '^GDAXI',
+      unit: 'pts',
+      baselineVolatility: 0.011,
+      tags: ['germany', 'autos', 'chemicals', 'industrials'],
+    }),
+    n('idx_nikkei225', 'Nikkei 225 Index', 'index', 'Asia Equity', 'Asia', {
+      ticker: '^N225',
+      unit: 'pts',
+      baselineVolatility: 0.013,
+      tags: ['japan', 'exporters', 'yen-sensitive'],
+    }),
+    n('idx_hang_seng', 'Hang Seng Index', 'index', 'Asia Equity', 'China', {
+      ticker: '^HSI',
+      unit: 'pts',
+      baselineVolatility: 0.016,
+      tags: ['hong-kong', 'china', 'tech', 'em'],
+    }),
+    n('idx_csi300', 'CSI 300 Index', 'index', 'China Equity', 'China', {
+      ticker: '000300.SS',
+      unit: 'pts',
+      baselineVolatility: 0.013,
+      tags: ['china', 'mainland', 'a-shares'],
+    }),
+    n('idx_nifty50', 'NIFTY 50 Index', 'index', 'India Equity', 'Asia', {
+      ticker: '^NSEI',
+      unit: 'pts',
+      baselineVolatility: 0.01,
+      tags: ['india', 'em', 'domestic-growth'],
+    }),
+    n('idx_kospi', 'KOSPI Composite Index', 'index', 'Korea Equity', 'Asia', {
+      ticker: '^KS11',
+      unit: 'pts',
+      baselineVolatility: 0.012,
+      tags: ['korea', 'semis', 'autos', 'memory'],
+    }),
+    n('idx_msci_em', 'MSCI Emerging Markets ETF (EEM)', 'index', 'EM Equity', 'Emerging Markets', {
+      ticker: 'EEM',
+      unit: '$',
+      baselineVolatility: 0.012,
+      tags: ['em', 'usd-sensitive', 'china', 'india'],
+    }),
+    n('idx_bcom', 'Bloomberg Commodity Index (BCOM)', 'index', 'Commodity Benchmark', 'Global', {
+      ticker: 'BCOM',
+      unit: 'pts',
+      baselineVolatility: 0.01,
+      tags: ['commodities', 'inflation-hedge'],
+    }),
+    n('idx_xle', 'Energy Select Sector ETF (XLE)', 'index', 'Sector ETF', 'North America', {
+      ticker: 'XLE',
+      unit: '$',
+      baselineVolatility: 0.016,
+      tags: ['energy', 'oil', 'majors'],
+    }),
+    n('idx_xlk', 'Technology Select Sector ETF (XLK)', 'index', 'Sector ETF', 'North America', {
+      ticker: 'XLK',
+      unit: '$',
+      baselineVolatility: 0.014,
+      tags: ['tech', 'software', 'semis'],
+    }),
+    n('idx_xli', 'Industrial Select Sector ETF (XLI)', 'index', 'Sector ETF', 'North America', {
+      ticker: 'XLI',
+      unit: '$',
+      baselineVolatility: 0.011,
+      tags: ['industrials', 'defense', 'machinery'],
+    }),
+    n('idx_xlu', 'Utilities Select Sector ETF (XLU)', 'index', 'Sector ETF', 'North America', {
+      ticker: 'XLU',
+      unit: '$',
+      baselineVolatility: 0.01,
+      tags: ['utilities', 'power', 'rate-sensitive'],
+    }),
+    n('idx_jets', 'US Global Jets ETF (JETS)', 'index', 'Sector ETF', 'Global', {
+      ticker: 'JETS',
+      unit: '$',
+      baselineVolatility: 0.019,
+      tags: ['airlines', 'travel', 'fuel'],
+    }),
+    n('idx_soxx', 'iShares Semiconductor ETF (SOXX)', 'index', 'Sector ETF', 'Global', {
+      ticker: 'SOXX',
+      unit: '$',
+      baselineVolatility: 0.021,
+      tags: ['semis', 'ai', 'chips'],
+    }),
+    n('idx_xme', 'SPDR Metals & Mining ETF (XME)', 'index', 'Sector ETF', 'Global', {
+      ticker: 'XME',
+      unit: '$',
+      baselineVolatility: 0.018,
+      tags: ['mining', 'metals', 'steel', 'copper'],
+    }),
+    n('idx_ibovespa', 'Bovespa Index (Ibovespa)', 'index', 'LatAm Equity', 'Latin America', {
+      ticker: '^BVSP',
+      unit: 'pts',
+      baselineVolatility: 0.014,
+      tags: ['brazil', 'commodities', 'em'],
+    }),
+
+    // Additional regional & sector benchmarks (16)
+    n('idx_taiex', 'Taiwan TAIEX Index', 'index', 'Asia Equity', 'Asia', {
+      ticker: '^TWII',
+      unit: 'pts',
+      baselineVolatility: 0.012,
+      tags: ['taiwan', 'tsmc', 'semis'],
+    }),
+    n('idx_stoxx50', 'Euro Stoxx 50 Index', 'index', 'European Equity', 'Europe', {
+      ticker: '^STOXX50E',
+      unit: 'pts',
+      baselineVolatility: 0.011,
+      tags: ['eurozone', 'blue-chip', 'asml'],
+    }),
+    n('idx_cac40', 'CAC 40 Index', 'index', 'European Equity', 'Europe', {
+      ticker: '^FCHI',
+      unit: 'pts',
+      baselineVolatility: 0.01,
+      tags: ['france', 'luxury', 'industrials'],
+    }),
+    n('idx_tsx', 'S&P/TSX Composite Index', 'index', 'Canada Equity', 'North America', {
+      ticker: '^GSPTSE',
+      unit: 'pts',
+      baselineVolatility: 0.009,
+      tags: ['canada', 'energy', 'mining'],
+    }),
+    n('idx_asx200', 'S&P/ASX 200 Index', 'index', 'Australia Equity', 'Asia-Pacific', {
+      ticker: '^AXJO',
+      unit: 'pts',
+      baselineVolatility: 0.009,
+      tags: ['australia', 'iron-ore', 'mining'],
+    }),
+    n('idx_rut', 'Russell 2000 Index', 'index', 'US Small Cap', 'North America', {
+      ticker: '^RUT',
+      unit: 'pts',
+      baselineVolatility: 0.014,
+      tags: ['small-caps', 'credit-sensitive', 'domestic'],
+    }),
+    n('idx_xlp', 'Consumer Staples ETF (XLP)', 'index', 'Sector ETF', 'North America', {
+      ticker: 'XLP',
+      unit: '$',
+      baselineVolatility: 0.008,
+      tags: ['staples', 'defensive', 'food'],
+    }),
+    n('idx_xly', 'Consumer Discretionary ETF (XLY)', 'index', 'Sector ETF', 'North America', {
+      ticker: 'XLY',
+      unit: '$',
+      baselineVolatility: 0.014,
+      tags: ['consumer', 'retail', 'autos'],
+    }),
+    n('idx_xlf', 'Financials Select Sector ETF (XLF)', 'index', 'Sector ETF', 'North America', {
+      ticker: 'XLF',
+      unit: '$',
+      baselineVolatility: 0.012,
+      tags: ['banks', 'financials', 'credit'],
+    }),
+    n('idx_xlb', 'Materials Select Sector ETF (XLB)', 'index', 'Sector ETF', 'North America', {
+      ticker: 'XLB',
+      unit: '$',
+      baselineVolatility: 0.012,
+      tags: ['materials', 'chemicals', 'fertilizer'],
+    }),
+    n('idx_ita', 'iShares U.S. Aerospace & Defense ETF (ITA)', 'index', 'Sector ETF', 'North America', {
+      ticker: 'ITA',
+      unit: '$',
+      baselineVolatility: 0.012,
+      tags: ['defense', 'aerospace'],
+    }),
+    n('idx_smh', 'VanEck Semiconductor ETF (SMH)', 'index', 'Sector ETF', 'Global', {
+      ticker: 'SMH',
+      unit: '$',
+      baselineVolatility: 0.022,
+      tags: ['semis', 'tsmc', 'nvda', 'asml'],
+    }),
+    n('idx_gdx', 'VanEck Gold Miners ETF (GDX)', 'index', 'Sector ETF', 'Global', {
+      ticker: 'GDX',
+      unit: '$',
+      baselineVolatility: 0.021,
+      tags: ['gold', 'miners'],
+    }),
+    n('idx_copx', 'Global X Copper Miners ETF (COPX)', 'index', 'Sector ETF', 'Global', {
+      ticker: 'COPX',
+      unit: '$',
+      baselineVolatility: 0.022,
+      tags: ['copper', 'miners'],
+    }),
+    n('idx_dba', 'Invesco DB Agriculture Fund (DBA)', 'index', 'Commodity ETF', 'Global', {
+      ticker: 'DBA',
+      unit: '$',
+      baselineVolatility: 0.009,
+      tags: ['agriculture', 'grains', 'softs'],
+    }),
+    n('idx_tlt', 'iShares 20+ Year Treasury Bond ETF (TLT)', 'index', 'Fixed Income ETF', 'North America', {
+      ticker: 'TLT',
+      unit: '$',
+      baselineVolatility: 0.011,
+      tags: ['treasuries', 'duration', 'bonds'],
+    }),
+  ],
+  edges: [],
+};
