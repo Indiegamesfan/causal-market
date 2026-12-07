@@ -17,3 +17,6 @@ data/*.json
 Thumbs.db
 *.log
 npm-debug.log*
+
+# Personal research notes
+intraday_nasdaq_strategies_summary.md
